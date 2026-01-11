@@ -1,0 +1,17 @@
+body{display: flex;justify-content: center;background-color: rgb(190, 199, 214);}
+
+#calculator{
+  border: 1px solid grey;
+  border-radius: 10px;
+  height: 504px;
+  width: 230px;
+  background-color: aliceblue;
+  
+  ;
+}
+.value { width: 89%;height: 15%;border: 1px solid grey; border-radius: 10px; margin: 10px;}
+
+.num{ 
+  height: 60px;width: 60px;margin: 3px;
+}
+#numpad{display: flex;justify-content: center;flex-wrap: wrap;}
