@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JB Calculator</title>
+  <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+
+  <div id="calculator"> 
+<input type="text" class="value"  readonly>
+<section id="numpad">
+    <button class="num" onclick="currentvalue = '';document.querySelector('.value').value = currentvalue;">C</button>
+    <button class="num" onclick="currentvalue = currentvalue + '1'; document.querySelector('.value').value = currentvalue;">1</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '2';document.querySelector('.value').value = currentvalue;">2</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '+';document.querySelector('.value').value = currentvalue;">+</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '3'; document.querySelector('.value').value = currentvalue;">3</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '4'; document.querySelector('.value').value = currentvalue;">4</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '-';document.querySelector('.value').value = currentvalue;">-</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '5'; document.querySelector('.value').value = currentvalue;">5</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '6'; document.querySelector('.value').value = currentvalue;">6</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '*'; document.querySelector('.value').value = currentvalue;">*</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '7';document.querySelector('.value').value = currentvalue; ">7</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '8';document.querySelector('.value').value = currentvalue; ">8</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '/';document.querySelector('.value').value = currentvalue;">/</button>
+
+    <button class="num" onclick=" let result = eval(currentvalue);
+ currentvalue = result;document.querySelector('.value').value = currentvalue;">=</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '9';document.querySelector('.value').value = currentvalue;">9</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '0';document.querySelector('.value').value = currentvalue;">0</button>
+
+    <button class="num" onclick="currentvalue = currentvalue + '.';document.querySelector('.value').value = currentvalue;">.</button>
+</section>
+  </div>
+
+  <script>
+ let currentvalue = '';
+ document.querySelector('.value').value = currentvalue;
+
+ 
+
+  </script>
+</body>
+</html>
